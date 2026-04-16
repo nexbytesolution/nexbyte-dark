@@ -8,21 +8,43 @@
     --fg: 23 23 23;
   }
   .dark {
-    --bg: 11 11 11;
-    --fg: 230 230 230;
+    --bg: 9 9 11;
+    --fg: 235 235 240;
   }
   body {
     @apply bg-[rgb(var(--bg))] text-[rgb(var(--fg))] antialiased;
-    line-height: 1.7;
+    line-height: 1.75;
+    letter-spacing: -0.01em;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply text-white;
-    line-height: 1.15;
+    letter-spacing: -0.025em;
+    line-height: 1.1;
   }
   :root h1, :root h2, :root h3, :root h4, :root h5, :root h6 {
     @apply text-neutral-900;
   }
   .dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
     @apply text-white;
+  }
+}
+
+@layer utilities {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-xl bg-gradient-to-r from-indigo-600 to-violet-600 font-semibold text-white transition-all duration-200;
+  }
+  .btn-primary:hover {
+    @apply from-indigo-500 to-violet-500 scale-[1.02] shadow-lg shadow-violet-500/15;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center rounded-xl border border-white/[.08] font-semibold text-neutral-300 transition-all duration-200;
+  }
+  .btn-secondary:hover {
+    @apply border-indigo-500/30 text-white scale-[1.02];
+  }
+  .surface {
+    @apply rounded-2xl border border-white/[.06] bg-white/[.015];
+  }
+  .surface:hover {
+    @apply border-white/[.1];
   }
 }

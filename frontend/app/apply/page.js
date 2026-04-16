@@ -6,7 +6,7 @@ import Footer from '../../components/Footer';
 const experienceLevels = ['Student', '0–2 yrs', '2–5 yrs', '5+ yrs'];
 
 function Field({ label, id, name, type = 'text', ...props }) {
-  const base = 'mt-2 block w-full rounded-lg border border-white/[.08] bg-white/[.03] px-4 py-3 text-sm text-white placeholder-neutral-600 outline-none transition-colors focus:border-indigo-500/40 focus:ring-0';
+  const base = 'mt-2 block w-full rounded-xl border border-white/[.06] bg-white/[.02] px-4 py-3.5 text-sm text-white placeholder-neutral-600 outline-none transition-all duration-200 focus:border-indigo-500/30 focus:ring-0';
   return (
     <div>
       <label htmlFor={id} className="block text-sm font-medium text-neutral-400">{label}</label>
@@ -30,8 +30,8 @@ export default function ApplyPage() {
   return (
     <>
       <Navbar />
-      <main className="px-5 py-20">
-        <div className="mx-auto max-w-xl">
+      <main className="px-6 py-24">
+        <div className="mx-auto max-w-lg">
           {/* Header */}
           <div data-testid="apply-header" className="text-center">
             <h1 className="text-3xl font-bold tracking-tight sm:text-4xl">

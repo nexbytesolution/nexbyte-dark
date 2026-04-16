@@ -51,52 +51,50 @@ function FadeIn({ children, className = '', delay = 0 }) {
 
 export default function ProblemSolution() {
   return (
-    <section data-testid="problem-solution-section" className="px-5 py-32">
-      {/* Inline animation styles */}
+    <section data-testid="problem-solution-section" className="px-6 py-36">
       <style>{`
         .fade-target {
           opacity: 0;
-          transform: translateY(24px);
-          transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+          transform: translateY(20px);
+          transition: opacity 0.7s ease-out, transform 0.7s ease-out;
         }
         .fade-target.animate-in {
           opacity: 1;
           transform: translateY(0);
         }
         .problem-card {
-          transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+          transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
         }
         .problem-card:hover {
-          transform: translateY(-4px);
-          box-shadow: 0 8px 32px rgba(239,68,68,.04);
+          transform: translateY(-3px);
+          box-shadow: 0 12px 40px rgba(239,68,68,.04);
           border-color: rgba(239,68,68,.1);
         }
       `}</style>
 
-      <div className="mx-auto max-w-5xl">
+      <div className="mx-auto max-w-4xl">
 
-        {/* Problem */}
         <FadeIn>
           <div data-testid="problem-block">
-            <p className="text-xs font-medium tracking-widest text-red-400/80 uppercase">
+            <p className="text-[11px] font-medium tracking-[.15em] text-red-400/80 uppercase">
               The Problem
             </p>
-            <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-[2.5rem]">
               Skills alone don&rsquo;t get you hired.
             </h2>
 
-            <div className="mt-12 grid gap-6 sm:grid-cols-2">
+            <div className="mt-14 grid gap-5 sm:grid-cols-2">
               {problems.map((p, i) => (
                 <FadeIn key={i} delay={i * 100}>
                   <div
                     data-testid={`problem-card-${i}`}
-                    className="problem-card rounded-xl border border-white/[.06] bg-white/[.02] p-6"
+                    className="problem-card surface p-7"
                   >
-                    <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-red-500/10 text-sm font-semibold text-red-400">
+                    <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-red-500/10 text-xs font-bold text-red-400">
                       {String(i + 1).padStart(2, '0')}
                     </span>
-                    <h3 className="mt-4 text-sm font-semibold">{p.title}</h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-neutral-400">
+                    <h3 className="mt-5 text-[15px] font-semibold">{p.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-neutral-400">
                       {p.desc}
                     </p>
                   </div>
@@ -106,45 +104,43 @@ export default function ProblemSolution() {
           </div>
         </FadeIn>
 
-        {/* Shift Divider */}
         <FadeIn>
-          <div data-testid="shift-divider" className="my-20 text-center">
+          <div data-testid="shift-divider" className="my-24 text-center">
             <div className="flex items-center gap-4">
-              <div className="h-px flex-1 bg-gradient-to-r from-transparent via-violet-500/25 to-transparent" />
-              <span className="text-xs font-medium tracking-widest text-violet-400/60 uppercase">
+              <div className="h-px flex-1 bg-gradient-to-r from-transparent via-violet-500/20 to-transparent" />
+              <span className="text-[11px] font-medium tracking-[.15em] text-violet-400/50 uppercase">
                 The shift
               </span>
-              <div className="h-px flex-1 bg-gradient-to-r from-transparent via-violet-500/25 to-transparent" />
+              <div className="h-px flex-1 bg-gradient-to-r from-transparent via-violet-500/20 to-transparent" />
             </div>
-            <p className="mt-6 text-lg font-semibold tracking-tight sm:text-xl">
+            <p className="mt-7 text-xl font-semibold tracking-tight sm:text-2xl">
               The industry doesn&rsquo;t reward learning. It rewards proof.
             </p>
-            <p className="mt-2 text-sm text-neutral-400">
+            <p className="mt-3 text-sm text-neutral-400">
               And proof comes from real execution.
             </p>
           </div>
         </FadeIn>
 
-        {/* Solution */}
         <FadeIn>
           <div data-testid="solution-block" className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-medium tracking-widest text-violet-400 uppercase">
+            <p className="text-[11px] font-medium tracking-[.15em] text-violet-400 uppercase">
               The Solution
             </p>
-            <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
+            <h2 className="mt-4 text-3xl font-bold tracking-tight sm:text-[2.5rem]">
               We don&rsquo;t train. We simulate real-world execution.
             </h2>
-            <p className="mt-5 text-base leading-relaxed text-neutral-400 sm:text-lg">
+            <p className="mt-6 text-base leading-relaxed text-neutral-400 sm:text-[1.1rem]">
               At NexByte, individuals work on real AI-driven projects, solve real
               problems, and build proof that the market values.
             </p>
-            <p className="mt-4 text-sm font-medium italic text-neutral-400">
+            <p className="mt-4 text-sm font-medium italic text-neutral-300/80">
               This is where learning becomes capability&thinsp;&mdash;&thinsp;and capability becomes opportunity.
             </p>
             <a
               href="/program"
               data-testid="solution-cta"
-              className="mt-8 inline-flex h-11 items-center rounded-lg border border-indigo-500/20 bg-indigo-500/5 px-6 text-sm font-semibold text-violet-400 transition-all hover:bg-indigo-500/10"
+              className="mt-10 inline-flex h-11 items-center rounded-xl border border-indigo-500/15 bg-indigo-500/[.04] px-7 text-sm font-semibold text-violet-400 transition-all duration-200 hover:bg-indigo-500/[.08] hover:scale-[1.02]"
             >
               Explore the Program &rarr;
             </a>

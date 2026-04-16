@@ -27,27 +27,27 @@ const pillars = [
 
 export default function Pillars() {
   return (
-    <section data-testid="pillars-section" className="px-5 py-32">
-      <div className="mx-auto max-w-5xl">
-        <p className="text-center text-xs font-medium tracking-widest text-neutral-500 uppercase">
+    <section data-testid="pillars-section" className="px-6 py-36">
+      <div className="mx-auto max-w-4xl">
+        <p className="text-center text-[11px] font-medium tracking-[.15em] text-neutral-500 uppercase">
           Transformation Framework
         </p>
-        <h2 className="mt-3 text-center text-3xl font-bold tracking-tight sm:text-4xl">
+        <h2 className="mt-4 text-center text-3xl font-bold tracking-tight sm:text-[2.5rem]">
           Build. Apply. Deliver. Position.
         </h2>
 
-        <div className="mt-14 grid gap-5 sm:grid-cols-2">
+        <div className="mt-16 grid gap-5 sm:grid-cols-2">
           {pillars.map((p, i) => (
             <div
               key={i}
               data-testid={`pillar-card-${p.title.toLowerCase()}`}
-              className="group rounded-xl border border-white/[.06] bg-white/[.02] p-6 transition-colors hover:border-indigo-500/15"
+              className="surface p-7 transition-all duration-200 hover:border-indigo-500/12 hover:scale-[1.01]"
             >
-              <span className={`inline-flex h-8 w-8 items-center justify-center rounded-lg text-xs font-bold ${p.accent}`}>
+              <span className={`inline-flex h-9 w-9 items-center justify-center rounded-lg text-xs font-bold ${p.accent}`}>
                 {p.step}
               </span>
-              <h3 className="mt-4 text-lg font-semibold">{p.title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-neutral-400">{p.desc}</p>
+              <h3 className="mt-5 text-lg font-semibold">{p.title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-neutral-400">{p.desc}</p>
             </div>
           ))}
         </div>
