@@ -10,11 +10,15 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main>
+      <main className="space-y-0">
         <Hero />
+        <hr className="border-white/[.04]" />
         <ProblemSolution />
+        <hr className="border-white/[.04]" />
         <Pillars />
+        <hr className="border-white/[.04]" />
         <Outcomes />
+        <hr className="border-white/[.04]" />
         <FinalCTA />
       </main>
       <Footer />
