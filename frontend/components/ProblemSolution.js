@@ -51,7 +51,7 @@ function FadeIn({ children, className = '', delay = 0 }) {
 
 export default function ProblemSolution() {
   return (
-    <section data-testid="problem-solution-section" className="px-5 py-24">
+    <section data-testid="problem-solution-section" className="px-5 py-32">
       {/* Inline animation styles */}
       <style>{`
         .fade-target {
@@ -68,8 +68,8 @@ export default function ProblemSolution() {
         }
         .problem-card:hover {
           transform: translateY(-4px);
-          box-shadow: 0 8px 32px rgba(239,68,68,.06);
-          border-color: rgba(239,68,68,.12);
+          box-shadow: 0 8px 32px rgba(239,68,68,.04);
+          border-color: rgba(239,68,68,.1);
         }
       `}</style>
 
@@ -96,7 +96,7 @@ export default function ProblemSolution() {
                       {String(i + 1).padStart(2, '0')}
                     </span>
                     <h3 className="mt-4 text-sm font-semibold">{p.title}</h3>
-                    <p className="mt-1.5 text-sm leading-relaxed text-neutral-500">
+                    <p className="mt-1.5 text-sm leading-relaxed text-neutral-400">
                       {p.desc}
                     </p>
                   </div>
@@ -119,7 +119,7 @@ export default function ProblemSolution() {
             <p className="mt-6 text-lg font-semibold tracking-tight sm:text-xl">
               The industry doesn&rsquo;t reward learning. It rewards proof.
             </p>
-            <p className="mt-2 text-sm text-neutral-500">
+            <p className="mt-2 text-sm text-neutral-400">
               And proof comes from real execution.
             </p>
           </div>
@@ -134,7 +134,7 @@ export default function ProblemSolution() {
             <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
               We don&rsquo;t train. We simulate real-world execution.
             </h2>
-            <p className="mt-5 text-base leading-relaxed text-neutral-500 sm:text-lg">
+            <p className="mt-5 text-base leading-relaxed text-neutral-400 sm:text-lg">
               At NexByte, individuals work on real AI-driven projects, solve real
               problems, and build proof that the market values.
             </p>

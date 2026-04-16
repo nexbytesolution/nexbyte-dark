@@ -2,10 +2,10 @@ export default function Hero() {
   return (
     <section
       data-testid="hero-section"
-      className="relative flex min-h-[85vh] items-center justify-center overflow-hidden px-5"
+      className="relative flex min-h-[90vh] items-center justify-center overflow-hidden px-5 py-32"
     >
       {/* Subtle radial glow */}
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_40%,rgba(109,40,217,.1),transparent)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_40%,rgba(109,40,217,.06),transparent)]" />
 
       <div className="relative z-10 mx-auto max-w-3xl text-center">
         <p
@@ -25,7 +25,7 @@ export default function Hero() {
 
         <p
           data-testid="hero-subtext"
-          className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-neutral-600 dark:text-neutral-400 sm:text-lg"
+          className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-neutral-500 dark:text-neutral-300 sm:text-lg"
         >
           Transform into an AI-enabled professional through real-world execution, not just theory.
         </p>

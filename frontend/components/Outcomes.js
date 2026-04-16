@@ -8,7 +8,7 @@ const outcomes = [
 
 export default function Outcomes() {
   return (
-    <section data-testid="outcomes-section" className="px-5 py-24">
+    <section data-testid="outcomes-section" className="px-5 py-32">
       <div className="mx-auto max-w-3xl">
         <p className="text-center text-xs font-medium tracking-widest text-violet-400 uppercase">
           Outcomes

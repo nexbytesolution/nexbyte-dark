@@ -27,7 +27,7 @@ const pillars = [
 
 export default function Pillars() {
   return (
-    <section data-testid="pillars-section" className="px-5 py-24">
+    <section data-testid="pillars-section" className="px-5 py-32">
       <div className="mx-auto max-w-5xl">
         <p className="text-center text-xs font-medium tracking-widest text-neutral-500 uppercase">
           Transformation Framework
@@ -47,7 +47,7 @@ export default function Pillars() {
                 {p.step}
               </span>
               <h3 className="mt-4 text-lg font-semibold">{p.title}</h3>
-              <p className="mt-1.5 text-sm leading-relaxed text-neutral-500">{p.desc}</p>
+              <p className="mt-1.5 text-sm leading-relaxed text-neutral-400">{p.desc}</p>
             </div>
           ))}
         </div>

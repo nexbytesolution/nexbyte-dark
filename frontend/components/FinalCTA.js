@@ -2,16 +2,16 @@ export default function FinalCTA() {
   return (
     <section
       data-testid="final-cta-section"
-      className="relative overflow-hidden px-5 py-28"
+      className="relative overflow-hidden px-5 py-36"
     >
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_60%,rgba(109,40,217,.08),transparent)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_60%,rgba(109,40,217,.05),transparent)]" />
 
       <div className="relative z-10 mx-auto max-w-2xl text-center">
         <h2 data-testid="final-cta-heading" className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
           Ready to Become Industry-Ready?
         </h2>
 
-        <p data-testid="final-cta-subtext" className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-neutral-500 sm:text-lg">
+        <p data-testid="final-cta-subtext" className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-neutral-400 sm:text-lg">
           Stop collecting certificates. Start building proof the market values.
         </p>
 
@@ -34,7 +34,7 @@ export default function FinalCTA() {
           </a>
         </div>
 
-        <p data-testid="final-cta-note" className="mt-6 text-xs text-neutral-600">
+        <p data-testid="final-cta-note" className="mt-6 text-xs text-neutral-500">
           Limited seats. Selective admission.
         </p>
       </div>
