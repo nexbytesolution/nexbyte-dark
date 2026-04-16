@@ -657,6 +657,9 @@ video {
 .max-w-5xl {
   max-width: 64rem;
 }
+.max-w-lg {
+  max-width: 32rem;
+}
 .flex-1 {
   flex: 1 1 0%;
 }
@@ -772,6 +775,9 @@ video {
 .bg-gradient-to-r {
   background-image: linear-gradient(to right, var(--tw-gradient-stops));
 }
+.bg-\[radial-gradient\(ellipse_70\%_50\%_at_50\%_60\%\2c rgba\(16\2c 185\2c 129\2c \.07\)\2c transparent\)\] {
+  background-image: radial-gradient(ellipse 70% 50% at 50% 60%,rgba(16,185,129,.07),transparent);
+}
 .from-transparent {
   --tw-gradient-from: transparent var(--tw-gradient-from-position);
   --tw-gradient-to: rgb(0 0 0 / 0) var(--tw-gradient-to-position);
@@ -822,6 +828,10 @@ video {
 .py-4 {
   padding-top: 1rem;
   padding-bottom: 1rem;
+}
+.py-28 {
+  padding-top: 7rem;
+  padding-bottom: 7rem;
 }
 .pb-4 {
   padding-bottom: 1rem;
@@ -1051,6 +1061,11 @@ video {
 
   .md\:text-6xl {
     font-size: 3.75rem;
+    line-height: 1;
+  }
+
+  .md\:text-5xl {
+    font-size: 3rem;
     line-height: 1;
   }
 }
