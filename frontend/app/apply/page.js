@@ -6,7 +6,7 @@ import Footer from '../../components/Footer';
 const experienceLevels = ['Student', '0–2 yrs', '2–5 yrs', '5+ yrs'];
 
 function Field({ label, id, type = 'text', ...props }) {
-  const base = 'mt-2 block w-full rounded-lg border border-white/[.08] bg-white/[.03] px-4 py-3 text-sm text-white placeholder-neutral-600 outline-none transition-colors focus:border-emerald-500/40 focus:ring-0';
+  const base = 'mt-2 block w-full rounded-lg border border-white/[.08] bg-white/[.03] px-4 py-3 text-sm text-white placeholder-neutral-600 outline-none transition-colors focus:border-indigo-500/40 focus:ring-0';
   return (
     <div>
       <label htmlFor={id} className="block text-sm font-medium text-neutral-400">{label}</label>
@@ -56,7 +56,7 @@ export default function ApplyPage() {
             <button
               type="submit"
               data-testid="apply-submit-btn"
-              className="mt-4 flex h-12 w-full items-center justify-center rounded-lg bg-emerald-500 text-sm font-semibold text-black transition-all hover:bg-emerald-400"
+              className="mt-4 flex h-12 w-full items-center justify-center rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 text-sm font-semibold text-white transition-all hover:from-indigo-500 hover:to-violet-500"
             >
               Apply Now
             </button>

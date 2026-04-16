@@ -21,7 +21,7 @@ export default function Navbar() {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
         <a href="/" data-testid="navbar-logo" className="text-xl font-bold tracking-tight text-white">
-          Nex<span className="text-emerald-400">Byte</span>
+          Nex<span className="text-violet-400">Byte</span>
         </a>
 
         {/* Desktop */}

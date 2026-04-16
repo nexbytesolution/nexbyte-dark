@@ -5,12 +5,12 @@ export default function Hero() {
       className="relative flex min-h-[85vh] items-center justify-center overflow-hidden px-5"
     >
       {/* Subtle radial glow */}
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_40%,rgba(16,185,129,.08),transparent)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_40%,rgba(109,40,217,.1),transparent)]" />
 
       <div className="relative z-10 mx-auto max-w-3xl text-center">
         <p
           data-testid="hero-tag"
-          className="mb-5 inline-block rounded-full border border-emerald-500/20 bg-emerald-500/5 px-4 py-1.5 text-xs font-medium tracking-widest text-emerald-400 uppercase"
+          className="mb-5 inline-block rounded-full border border-violet-500/20 bg-violet-500/5 px-4 py-1.5 text-xs font-medium tracking-widest text-violet-400 uppercase"
         >
           AI Talent Pipeline
         </p>
@@ -34,7 +34,7 @@ export default function Hero() {
           <a
             href="/apply"
             data-testid="hero-apply-btn"
-            className="inline-flex h-12 w-full items-center justify-center rounded-lg bg-emerald-500 px-8 text-sm font-semibold text-black transition-all hover:bg-emerald-400 sm:w-auto"
+            className="inline-flex h-12 w-full items-center justify-center rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 px-8 text-sm font-semibold text-white transition-all hover:from-indigo-500 hover:to-violet-500 sm:w-auto"
           >
             Apply Now
           </a>
@@ -43,7 +43,7 @@ export default function Hero() {
             target="_blank"
             rel="noopener noreferrer"
             data-testid="hero-call-btn"
-            className="inline-flex h-12 w-full items-center justify-center rounded-lg border border-white/10 px-8 text-sm font-semibold text-neutral-300 transition-all hover:border-white/25 hover:text-white sm:w-auto"
+            className="inline-flex h-12 w-full items-center justify-center rounded-lg border border-indigo-500/20 px-8 text-sm font-semibold text-neutral-300 transition-all hover:border-indigo-500/40 hover:text-white sm:w-auto"
           >
             Book a Call
           </a>

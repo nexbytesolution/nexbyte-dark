@@ -4,7 +4,7 @@ export default function FinalCTA() {
       data-testid="final-cta-section"
       className="relative overflow-hidden px-5 py-28"
     >
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_60%,rgba(16,185,129,.07),transparent)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_70%_50%_at_50%_60%,rgba(109,40,217,.08),transparent)]" />
 
       <div className="relative z-10 mx-auto max-w-2xl text-center">
         <h2 data-testid="final-cta-heading" className="text-3xl font-bold tracking-tight sm:text-4xl md:text-5xl">
@@ -19,7 +19,7 @@ export default function FinalCTA() {
           <a
             href="/apply"
             data-testid="final-cta-apply-btn"
-            className="inline-flex h-12 w-full items-center justify-center rounded-lg bg-emerald-500 px-8 text-sm font-semibold text-black transition-all hover:bg-emerald-400 sm:w-auto"
+            className="inline-flex h-12 w-full items-center justify-center rounded-lg bg-gradient-to-r from-indigo-600 to-violet-600 px-8 text-sm font-semibold text-white transition-all hover:from-indigo-500 hover:to-violet-500 sm:w-auto"
           >
             Apply Now
           </a>
@@ -28,7 +28,7 @@ export default function FinalCTA() {
             target="_blank"
             rel="noopener noreferrer"
             data-testid="final-cta-call-btn"
-            className="inline-flex h-12 w-full items-center justify-center rounded-lg border border-white/10 px-8 text-sm font-semibold text-neutral-300 transition-all hover:border-white/25 hover:text-white sm:w-auto"
+            className="inline-flex h-12 w-full items-center justify-center rounded-lg border border-indigo-500/20 px-8 text-sm font-semibold text-neutral-300 transition-all hover:border-indigo-500/40 hover:text-white sm:w-auto"
           >
             Book a Call
           </a>

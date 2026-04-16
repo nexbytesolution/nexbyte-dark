@@ -110,11 +110,11 @@ export default function ProblemSolution() {
         <FadeIn>
           <div data-testid="shift-divider" className="my-20 text-center">
             <div className="flex items-center gap-4">
-              <div className="h-px flex-1 bg-gradient-to-r from-transparent via-emerald-500/25 to-transparent" />
-              <span className="text-xs font-medium tracking-widest text-emerald-400/60 uppercase">
+              <div className="h-px flex-1 bg-gradient-to-r from-transparent via-violet-500/25 to-transparent" />
+              <span className="text-xs font-medium tracking-widest text-violet-400/60 uppercase">
                 The shift
               </span>
-              <div className="h-px flex-1 bg-gradient-to-r from-transparent via-emerald-500/25 to-transparent" />
+              <div className="h-px flex-1 bg-gradient-to-r from-transparent via-violet-500/25 to-transparent" />
             </div>
             <p className="mt-6 text-lg font-semibold tracking-tight sm:text-xl">
               The industry doesn&rsquo;t reward learning. It rewards proof.
@@ -128,7 +128,7 @@ export default function ProblemSolution() {
         {/* Solution */}
         <FadeIn>
           <div data-testid="solution-block" className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-medium tracking-widest text-emerald-400 uppercase">
+            <p className="text-xs font-medium tracking-widest text-violet-400 uppercase">
               The Solution
             </p>
             <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-4xl">
@@ -144,7 +144,7 @@ export default function ProblemSolution() {
             <a
               href="/program"
               data-testid="solution-cta"
-              className="mt-8 inline-flex h-11 items-center rounded-lg border border-emerald-500/20 bg-emerald-500/5 px-6 text-sm font-semibold text-emerald-400 transition-all hover:bg-emerald-500/10"
+              className="mt-8 inline-flex h-11 items-center rounded-lg border border-indigo-500/20 bg-indigo-500/5 px-6 text-sm font-semibold text-violet-400 transition-all hover:bg-indigo-500/10"
             >
               Explore the Program &rarr;
             </a>
