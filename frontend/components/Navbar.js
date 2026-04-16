@@ -17,8 +17,8 @@ export default function Navbar() {
       className="sticky top-0 z-50 w-full border-b border-white/10 bg-black/80 backdrop-blur-xl"
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-5">
-        <a href="/" data-testid="navbar-logo" className="text-xl font-bold tracking-tight text-white">
-          Nex<span className="text-violet-400">Byte</span>
+        <a href="/" data-testid="navbar-logo" className="flex items-center">
+          <img src="/logo.png" alt="NexByte Solutions" className="h-8" />
         </a>
 
         {/* Desktop */}
