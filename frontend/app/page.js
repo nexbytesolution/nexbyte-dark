@@ -2,6 +2,7 @@ import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Hero from '../components/Hero';
 import ProblemSolution from '../components/ProblemSolution';
+import Pillars from '../components/Pillars';
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <main>
         <Hero />
         <ProblemSolution />
+        <Pillars />
       </main>
       <Footer />
     </>
