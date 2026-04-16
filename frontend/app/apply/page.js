@@ -5,22 +5,22 @@ import Footer from '../../components/Footer';
 
 const experienceLevels = ['Student', '0–2 yrs', '2–5 yrs', '5+ yrs'];
 
-function Field({ label, id, type = 'text', ...props }) {
+function Field({ label, id, name, type = 'text', ...props }) {
   const base = 'mt-2 block w-full rounded-lg border border-white/[.08] bg-white/[.03] px-4 py-3 text-sm text-white placeholder-neutral-600 outline-none transition-colors focus:border-indigo-500/40 focus:ring-0';
   return (
     <div>
       <label htmlFor={id} className="block text-sm font-medium text-neutral-400">{label}</label>
       {type === 'select' ? (
-        <select id={id} data-testid={id} className={`${base} appearance-none`} {...props}>
+        <select id={id} name={name} data-testid={id} className={`${base} appearance-none`} {...props}>
           <option value="" className="bg-neutral-900">Select</option>
           {experienceLevels.map((l) => (
             <option key={l} value={l} className="bg-neutral-900">{l}</option>
           ))}
         </select>
       ) : type === 'textarea' ? (
-        <textarea id={id} data-testid={id} rows={4} className={`${base} resize-none`} {...props} />
+        <textarea id={id} name={name} data-testid={id} rows={4} className={`${base} resize-none`} {...props} />
       ) : (
-        <input id={id} data-testid={id} type={type} className={base} {...props} />
+        <input id={id} name={name} data-testid={id} type={type} className={base} {...props} />
       )}
     </div>
   );
@@ -43,15 +43,16 @@ export default function ApplyPage() {
           </div>
 
           {/* Form */}
-          <form data-testid="apply-form" className="mt-14 space-y-6" onSubmit={(e) => e.preventDefault()}>
-            <Field label="Name" id="name" placeholder="Your full name" />
-            <Field label="Email" id="email" type="email" placeholder="you@example.com" />
-            <Field label="Phone" id="phone" placeholder="Your phone number" />
-            <Field label="Current Role" id="role" placeholder="e.g. Student, Software Engineer" />
-            <Field label="Experience Level" id="experience" type="select" />
-            <Field label="Why do you want to join?" id="why" type="textarea" placeholder="What drives your interest in this program?" />
-            <Field label="What are your goals?" id="goals" type="textarea" placeholder="Where do you want to be in 6–12 months?" />
-            <Field label="What challenges are you facing?" id="challenges" type="textarea" placeholder="What's holding you back right now?" />
+          <form data-testid="apply-form" className="mt-14 space-y-6" action="https://formspree.io/f/mqewplgn" method="POST">
+            <input type="hidden" name="_subject" value="New AI Talent Pipeline Application" />
+            <Field label="Name" id="name" name="name" placeholder="Your full name" />
+            <Field label="Email" id="email" name="email" type="email" placeholder="you@example.com" />
+            <Field label="Phone" id="phone" name="phone" placeholder="Your phone number" />
+            <Field label="Current Role" id="role" name="role" placeholder="e.g. Student, Software Engineer" />
+            <Field label="Experience Level" id="experience" name="experience" type="select" />
+            <Field label="Why do you want to join?" id="why" name="reason" type="textarea" placeholder="What drives your interest in this program?" />
+            <Field label="What are your goals?" id="goals" name="goals" type="textarea" placeholder="Where do you want to be in 6–12 months?" />
+            <Field label="What challenges are you facing?" id="challenges" name="challenges" type="textarea" placeholder="What's holding you back right now?" />
 
             <button
               type="submit"
